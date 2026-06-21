@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniela Fernandes Rodrigues | Personal Trainer</title>
+  <meta name="description" content="Personal trainer e fitness coach em Juiz de Fora (MG). Treino presencial, consultoria online, treino em casa e acompanhamento nutricional sob medida para resultados reais." />
+  <link rel="canonical" href="https://www.danielapersonal.com.br/" />
+  <meta name="theme-color" content="#15110D" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Daniela Fernandes Rodrigues | Personal Trainer & Fitness Coach" />
+  <meta property="og:description" content="Treino presencial, consultoria online e acompanhamento nutricional em Juiz de Fora (MG)." />
+  <meta property="og:url" content="https://www.danielapersonal.com.br/" />
+  <meta property="og:image" content="images/og-cover.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23FF4B33'/%3E%3Ctext x='32' y='44' font-family='Arial, sans-serif' font-weight='900' font-size='32' fill='white' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <style>:root {
+    --bg-dark:        #15110D;
+  --bg-dark-alt:    #1C1611;
+  --bg-light:       #F6F1E8;
+  --bg-light-alt:   #EDE5D4;
+  --ink:            #1B1611;
+  --cream:          #F3ECDF;
+  --cream-soft:     #C9BEAE;
+  --ember:          #FF4B33;
+  --ember-deep:     #C73420;
+  --gold:           #C9A15A;
+  --border-dark:    rgba(243, 236, 223, 0.14);
+  --border-light:   rgba(27, 22, 17, 0.14);
+
+    --font-display: 'Anton', 'Arial Narrow', sans-serif;
+  --font-body: 'Work Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+    --sidebar-w: 272px;
+  --gutter: clamp(1.5rem, 5vw, 5rem);
+  --radius: 14px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg-dark);
+  color: var(--cream);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { display: block; max-width: 100%; }
+
+ul { list-style: none; }
+
+a { color: inherit; text-decoration: none; }
+
+button { font: inherit; background: none; border: none; cursor: pointer; color: inherit; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  background: var(--ember);
+  color: #fff;
+  padding: 0.8rem 1.4rem;
+  border-radius: 8px;
+  z-index: 2000;
+  font-weight: 600;
+  transition: top 0.2s ease;
+}
+.skip-link:focus { top: 1rem; }
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--ember);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ember);
+  margin-bottom: 1.1rem;
+}
+.kicker::before {
+  content: '';
+  width: 26px;
+  height: 2px;
+  background: var(--ember);
+  flex-shrink: 0;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  line-height: 1.05;
+  font-weight: 400;
+}
+
+.section-light h1, .section-light h2, .section-light h3 { color: var(--ink); }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 1rem 2.1rem;
+  border-radius: 9px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: 2px solid transparent;
+  transition: transform 0.18s ease, background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+  white-space: nowrap;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn:active { transform: translateY(0); }
+
+.btn-primary {
+  background: var(--ember);
+  color: #fff;
+  border-color: var(--ember);
+}
+.btn-primary:hover { background: var(--ember-deep); border-color: var(--ember-deep); }
+
+.btn-ghost {
+  border-color: var(--cream-soft);
+  color: var(--cream);
+}
+.btn-ghost:hover { border-color: var(--cream); background: rgba(243,236,223,0.06); }
+
+.btn-ghost.on-light {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+.btn-ghost.on-light:hover { background: rgba(27,22,17,0.06); }
+
+.sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: var(--sidebar-w);
+  height: 100vh;
+  background: var(--bg-dark-alt);
+  border-right: 1px solid var(--border-dark);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2.4rem 1.6rem;
+  z-index: 1000;
+  overflow-y: auto;
+}
+
+.avatar {
+  width: 108px;
+  height: 108px;
+  border-radius: 50%;
+  background: linear-gradient(150deg, var(--ember), var(--ember-deep));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid var(--bg-dark-alt);
+  box-shadow: 0 0 0 2px var(--border-dark);
+  flex-shrink: 0;
+}
+.avatar span {
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  color: #fff;
+  letter-spacing: 0.02em;
+}
+.avatar img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.sidebar-name {
+  margin-top: 1.4rem;
+  text-align: center;
+  font-size: 1.3rem;
+  color: #fff;
+  line-height: 1.15;
+}
+.sidebar-role {
+  display: block;
+  margin-top: 0.5rem;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--cream-soft);
+}
+
+.main-nav { margin-top: 2.6rem; width: 100%; }
+.main-nav ul { display: flex; flex-direction: column; gap: 0.3rem; }
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--cream-soft);
+  border-left: 3px solid transparent;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.nav-item:hover { color: #fff; background: rgba(255,255,255,0.05); }
+.nav-item.active {
+  color: #fff;
+  background: rgba(255, 75, 51, 0.12);
+  border-left-color: var(--ember);
+}
+
+.sidebar .btn-sidebar-cta {
+  margin-top: auto;
+  padding-top: 2rem;
+  width: 100%;
+}
+.sidebar .btn-sidebar-cta .btn { width: 100%; justify-content: center; }
+
+.hero {
+  margin-left: var(--sidebar-w);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  background:
+    linear-gradient(115deg, rgba(21,17,13,0.97) 35%, rgba(21,17,13,0.78) 100%),
+    radial-gradient(circle at 80% 20%, rgba(255,75,51,0.18), transparent 55%),
+    url('images/bg-fitness.jpg') center/cover no-repeat;
+  padding: 7rem var(--gutter) 5rem;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1.25fr 0.85fr;
+  gap: clamp(2.5rem, 6vw, 5rem);
+  align-items: center;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.hero-copy h1 {
+  font-size: clamp(2.6rem, 5.4vw, 4.6rem);
+  color: #fff;
+}
+.hero-copy h1 .accent { color: var(--ember); }
+
+.hero-lead {
+  margin-top: 1.6rem;
+  font-size: 1.18rem;
+  color: var(--cream-soft);
+  max-width: 540px;
+}
+
+.hero-actions {
+  margin-top: 2.6rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.tag-card {
+  background: var(--bg-light);
+  color: var(--ink);
+  border-radius: var(--radius);
+  padding: 2.2rem 2rem;
+  position: relative;
+  transform: rotate(-2deg);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.45);
+}
+.tag-card::before {
+  content: '';
+  position: absolute;
+  top: -10px; right: 28px;
+  width: 26px; height: 26px;
+  background: var(--ember);
+  border-radius: 50%;
+  box-shadow: 0 0 0 6px var(--bg-dark);
+}
+.tag-card .kicker { margin-bottom: 0.9rem; }
+.tag-card .tag-quote {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  text-transform: none;
+  line-height: 1.25;
+  letter-spacing: 0;
+}
+.tag-card .tag-author {
+  display: block;
+  margin-top: 1.2rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ember-deep);
+}
+
+.section {
+  margin-left: var(--sidebar-w);
+  padding: clamp(4.5rem, 8vw, 7.5rem) var(--gutter);
+  scroll-margin-top: 2rem;
+}
+.section-dark { background: var(--bg-dark); }
+.section-alt  { background: var(--bg-dark-alt); }
+.section-light { background: var(--bg-light); }
+
+.section-inner { max-width: 1180px; margin: 0 auto; }
+
+.section-head { max-width: 640px; margin-bottom: 3.5rem; }
+.section-head h2 { font-size: clamp(2rem, 3.6vw, 2.9rem); }
+.section-head p { margin-top: 1.1rem; font-size: 1.08rem; color: var(--cream-soft); }
+.section-light .section-head p { color: #4a4138; }
+
+.section-head.centered { margin-left: auto; margin-right: auto; text-align: center; }
+.section-head.centered .kicker { justify-content: center; }
+.section-head.centered .kicker::before { display: none; }
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: clamp(2.5rem, 6vw, 5rem);
+  align-items: center;
+}
+.about-text p { color: #4a4138; font-size: 1.08rem; margin-top: 1.2rem; }
+.about-text p:first-of-type { margin-top: 1.6rem; }
+
+.about-points {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+.about-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+.about-points svg { flex-shrink: 0; width: 20px; height: 20px; color: var(--ember); margin-top: 0.15rem; }
+
+.about-portrait {
+  aspect-ratio: 4/5;
+  border-radius: var(--radius);
+  background: linear-gradient(160deg, var(--ink) 0%, #34281f 100%);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-light);
+}
+.about-portrait img { width: 110%; height: 120%; object-fit: cover; }
+.about-portrait .placeholder-mark {
+  color: rgba(243,236,223,0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+  text-align: center;
+  padding: 2rem;
+}
+.about-portrait .placeholder-mark svg { width: 52px; height: 52px; color: var(--ember); }
+.about-portrait .placeholder-mark span {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.6rem;
+}
+
+.service-card {
+  background: var(--bg-dark);
+  border: 1px solid var(--border-dark);
+  border-radius: var(--radius);
+  padding: 2.2rem 1.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+}
+.section-alt .service-card { background: var(--bg-dark-alt); }
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--ember);
+}
+
+.service-icon {
+  width: 48px; height: 48px;
+  border-radius: 10px;
+  background: rgba(255,75,51,0.12);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--ember);
+}
+.service-icon svg { width: 24px; height: 24px; }
+
+.service-card h3 {
+  font-size: 1.35rem;
+  color: #fff;
+  text-transform: none;
+  font-family: var(--font-body);
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.service-card p { color: var(--cream-soft); font-size: 0.98rem; flex-grow: 1; }
+
+.service-card .card-link {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ember);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: gap 0.2s ease;
+}
+.service-card .card-link:hover { gap: 0.7rem; }
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.6rem;
+}
+
+.testimonial-card {
+  background: var(--bg-light-alt);
+  border-radius: var(--radius);
+  padding: 2.2rem;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-light);
+}
+.testimonial-card .quote-mark { width: 30px; height: 22px; color: var(--gold); margin-bottom: 1rem; }
+.testimonial-card p.quote { color: #3a322a; font-size: 1.02rem; flex-grow: 1; }
+
+.testimonial-footer {
+  margin-top: 1.5rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+.testimonial-who strong { display: block; color: var(--ink); font-size: 1rem; }
+.testimonial-who span { font-size: 0.85rem; color: #6b6053; }
+
+.result-chip {
+  background: var(--ember);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.4rem;
+}
+
+.pillar-card {
+  background: var(--bg-dark-alt);
+  border: 1px solid var(--border-dark);
+  border-radius: var(--radius);
+  padding: 2rem 1.7rem;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+.pillar-card:hover { border-color: var(--gold); transform: translateY(-4px); }
+.pillar-card .pillar-icon {
+  width: 44px; height: 44px;
+  border-radius: 10px;
+  background: rgba(201,161,90,0.14);
+  color: var(--gold);
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 1.2rem;
+}
+.pillar-icon svg { width: 22px; height: 22px; }
+.pillar-card h3 {
+  font-size: 1.12rem;
+  text-transform: none;
+  font-family: var(--font-body);
+  font-weight: 700;
+  color: #fff;
+}
+.pillar-card p { margin-top: 0.6rem; font-size: 0.95rem; color: var(--cream-soft); }
+
+.faq-list {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.faq-item {
+  background: var(--bg-light-alt);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.faq-item[open] { border-color: var(--ember); }
+
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 1.3rem 1.6rem;
+  font-weight: 700;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+
+.faq-item summary .faq-icon {
+  flex-shrink: 0;
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  background: var(--ember);
+  color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem;
+  font-weight: 700;
+  transition: transform 0.25s ease;
+}
+.faq-item[open] summary .faq-icon { transform: rotate(45deg); }
+
+.faq-item .faq-answer {
+  padding: 0 1.6rem 1.5rem;
+  color: #4a4138;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.faq-cta {
+  text-align: center;
+  margin-top: 3rem;
+}
+.faq-cta p { color: #4a4138; margin-bottom: 1.2rem; font-size: 1.05rem; }
+
+.contact-section {
+  background: linear-gradient(160deg, var(--bg-dark-alt), var(--bg-dark));
+  text-align: center;
+}
+.contact-section .section-inner { max-width: 720px; }
+.contact-lead { color: var(--cream-soft); font-size: 1.12rem; margin-top: 1rem; }
+
+.contact-methods {
+  margin-top: 2.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  align-items: center;
+}
+
+.contact-method {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.9rem 1.5rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-dark);
+  font-weight: 600;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+  min-width: 260px;
+  justify-content: center;
+}
+.contact-method:hover { border-color: var(--ember); transform: translateY(-2px); }
+.contact-method svg { width: 20px; height: 20px; color: var(--ember); flex-shrink: 0; }
+
+.contact-method.whatsapp {
+  background: #1FA855;
+  border-color: #1FA855;
+  color: #fff;
+}
+.contact-method.whatsapp svg { color: #fff; }
+.contact-method.whatsapp:hover { background: #189146; }
+
+.social-row {
+  margin-top: 2.6rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+.social-row a {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--border-dark);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--cream);
+  transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+.social-row a svg { width: 19px; height: 19px; }
+.social-row a:hover { border-color: var(--ember); color: var(--ember); transform: translateY(-3px); }
+
+
+footer {
+  margin-left: var(--sidebar-w);
+  background: var(--bg-dark);
+  border-top: 1px solid var(--border-dark);
+  padding: 2.2rem var(--gutter);
+  text-align: center;
+  color: var(--cream-soft);
+  font-size: 0.9rem;
+}
+footer p + p { margin-top: 0.3rem; }
+
+@media (max-width: 1080px) {
+  .hero-inner { grid-template-columns: 1fr; }
+  .tag-card { transform: none; max-width: 480px; }
+  .about-grid { grid-template-columns: 1fr; }
+  .about-portrait { order: -1; max-width: 420px; margin: 0 auto; aspect-ratio: 16/10; }
+}
+
+@media (max-width: 960px) {
+  :root { --sidebar-w: 0px; }
+
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+    border-right: none;
+    border-bottom: 1px solid var(--border-dark);
+    padding: 1.2rem 1.5rem;
+    gap: 0 1.2rem;
+  }
+  .avatar { width: 60px; height: 60px; order: 1; }
+  .avatar span { font-size: 1.4rem; }
+  .sidebar-name { order: 2; text-align: left; margin-top: 0; font-size: 1.05rem; flex: 1; }
+  .sidebar-role { margin-top: 0.2rem; }
+  .main-nav { order: 4; width: 100%; margin-top: 1rem; }
+  .main-nav ul { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 0.4rem; }
+  .nav-item { border-left: none; border-bottom: 2px solid transparent; padding: 0.5rem 0.7rem; font-size: 0.9rem; }
+  .nav-item.active { border-bottom-color: var(--ember); background: transparent; }
+  .sidebar .btn-sidebar-cta { order: 3; width: auto; padding-top: 0; }
+  .sidebar .btn-sidebar-cta .btn { width: auto; padding: 0.7rem 1.3rem; font-size: 0.85rem; }
+
+  .hero, .section, footer { margin-left: 0; }
+  .hero { min-height: auto; padding: 4rem var(--gutter) 4.5rem; background-attachment: scroll; }
+}
+
+@media (max-width: 600px) {
+  .hero-copy h1 { font-size: 2.4rem; }
+  .hero-actions { flex-direction: column; align-items: stretch; }
+  .hero-actions .btn { justify-content: center; }
+  .contact-method { min-width: 100%; }
+  .section { padding: 3.5rem 1.3rem; }
+}</style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Daniela Fernandes Rodrigues",
+    "jobTitle": "Personal Trainer & Fitness Coach",
+    "description": "Personal trainer e fitness coach em Juiz de Fora (MG), especialista em treino presencial, consultoria online e treino em casa.",
+    "url": "https://www.danielapersonal.com.br",
+    "image": "images/escolhida.jpg",
+    "knowsAbout": ["Treinamento personalizado", "Fitness coaching", "Treino funcional", "Nutrição esportiva"],
+    "sameAs": [
+      "https://instagram.com/danielafrofrigues2023",
+"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Juiz de Fora",
+      "addressRegion": "MG",
+      "addressCountry": "BR"
+    },,
+    "telephone": "+5532987101669"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <aside class="sidebar">
+    <div class="avatar">
+      <span aria-hidden="true">DR</span>
+
+    </div>
+    <p class="sidebar-name">Daniela Fernandes Rodrigues<span class="sidebar-role">Personal Trainer &amp; Coach</span></p>
+
+    <nav class="main-nav" aria-label="Navegação principal">
+      <ul>
+        <li><a href="#sobre" class="nav-item">Quem Sou</a></li>
+        <li><a href="#servicos" class="nav-item">Meus Programas</a></li>
+        <li><a href="#resultados" class="nav-item">Transformações</a></li>
+        <li><a href="#metodo" class="nav-item">Como Eu Trabalho</a></li>
+        <li><a href="#faq" class="nav-item">Dúvidas Frequentes</a></li>
+        <li><a href="#contato" class="nav-item">Vamos Conversar</a></li>
+      </ul>
+    </nav>
+
+    <div class="btn-sidebar-cta">
+      <a href="#contato" class="btn btn-primary">Comece sua jornada</a>
+    </div>
+  </aside>
+
+  <header class="hero" id="topo">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="kicker">Personal Trainer &amp; Fitness Coach · Juiz de Fora, MG</p>
+        <h1>Liberte seu potencial.<br><span class="accent">Transforme corpo e mente.</span></h1>
+        <p class="hero-lead">Treinos pensados para a sua rotina real, com técnica, ciência do exercício e acompanhamento próximo — para você construir força e confiança que duram.</p>
+        <div class="hero-actions">
+          <a href="#contato" class="btn btn-primary">Quero minha transformação</a>
+          <a href="#servicos" class="btn btn-ghost">Ver programas</a>
+        </div>
+      </div>
+
+      <aside class="tag-card">
+        <p class="kicker">Filosofia</p>
+        <p class="tag-quote">"Resultado não é sorte. É treino certo, constância e alguém que acredita em você."</p>
+        <span class="tag-author">— Daniela F. R.</span>
+      </aside>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section id="sobre" class="section section-light">
+      <div class="section-inner about-grid">
+        <div class="about-text">
+          <p class="kicker">Quem é a Dani</p>
+          <h2>Ciência do treino.<br>Toque humano.</h2>
+          <p>Olá! Sou a Daniela Fernandes Rodrigues, e minha missão é ser a ponte entre onde você está e onde você quer chegar. Como personal trainer e fitness coach, eu uno o que há de mais recente na ciência do exercício a uma abordagem personalizada e motivadora.</p>
+          <p>Minha paixão é ver cada aluno superar desafios, alcançar metas e descobrir uma versão mais forte, saudável e feliz de si mesmo. Mais do que treinos, construímos resultados reais e sustentáveis.</p>
+          <ul class="about-points">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9"/></svg>
+              Avaliação física individual antes de montar qualquer plano
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9"/></svg>
+              Planejamento baseado em evidência.
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9"/></svg>
+              Acompanhamento próximo, sessão a sessão
+            </li>
+          </ul>
+        </div>
+        <div class="about-portrait">
+
+          <div class="placeholder-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></svg>
+            <img src="file_00000000bea4720eb0f22d436b296cfa.jpg" alt="Minha imagem">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="section section-dark">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="kicker">Meus programas</p>
+          <h2>Treine do seu jeito</h2>
+          <p>Cinco caminhos, um único objetivo: te levar até onde você quer chegar, no formato que faz sentido para a sua rotina.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6M2 10v4M20 9v6M22 10v4M7 12h10M7 9v6M17 9v6"/></svg>
+            </div>
+            <h3>Treino Presencial Personalizado</h3>
+            <p>Sessões 1 a 1 com foco total nos seus objetivos, na academia, no parque ou no conforto da sua casa. Orientação técnica precisa e motivação constante.</p>
+            <a href="#contato" class="card-link">Saiba mais →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="1.5"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3>Consultoria Online Premium</h3>
+            <p>Treine de qualquer lugar com planos detalhados, acompanhamento via aplicativo e suporte contínuo. Flexibilidade sem abrir mão da qualidade.</p>
+            <a href="#contato" class="card-link">Saiba mais →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 10v9a1 1 0 0 0 1 1h3v-6h4v6h3a1 1 0 0 0 1-1v-9"/></svg>
+            </div>
+            <h3>Programas de Home Workout</h3>
+            <p>Desenvolvidos para o seu espaço e os recursos que você já tem. Planos eficientes para manter a rotina com alta performance, sem sair de casa.</p>
+            <a href="#contato" class="card-link">Saiba mais →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21c8 0 14-6 14-14 0 0-10-2-14 6-2 3-2 8 0 8z"/><path d="M5 21c2-4 4-7 9-10"/></svg>
+            </div>
+            <h3>Acompanhamento Nutricional Integrado</h3>
+            <p>Resultados exponenciais com a combinação de treino e alimentação, em parceria com nutricionistas, complementando seu esforço físico.</p>
+            <a href="#contato" class="card-link">Saiba mais →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 9.5l5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg>
+            </div>
+            <h3>Vídeo Aulas de Técnica Avançada</h3>
+            <p>Aprimore sua execução e previna lesões com a biblioteca de vídeo aulas, com detalhes minuciosos de cada movimento.</p>
+            <a href="#contato" class="card-link">Saiba mais →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="resultados" class="section section-light">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="kicker">Resultados reais</p>
+          <h2>Histórias que inspiram</h2>
+          <p>Cada aluno chega com um objetivo diferente. O que não muda é o compromisso com o resultado.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <svg class="quote-mark" viewBox="0 0 32 24" fill="currentColor" aria-hidden="true"><path d="M0 24V14.5C0 6.5 5 1 12 0v5.5c-4 1-6 4-6 7.5h6V24H0zm18 0V14.5c0-8 5-13.5 12-14.5v5.5c-4 1-6 4-6 7.5h6V24H18z"/></svg>
+            <p class="quote">"Em 3 meses com a Dani, não só perdi peso, mas recuperei minha energia e autoestima! Ela transformou meu treino em um momento que eu amo. Uma verdadeira mentora."</p>
+            <div class="testimonial-footer">
+              <div class="testimonial-who">
+                <strong>Marina S.</strong>
+                <span>Empresária, 35 anos</span>
+              </div>
+              <span class="result-chip">-8kg em 3 meses</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <svg class="quote-mark" viewBox="0 0 32 24" fill="currentColor" aria-hidden="true"><path d="M0 24V14.5C0 6.5 5 1 12 0v5.5c-4 1-6 4-6 7.5h6V24H0zm18 0V14.5c0-8 5-13.5 12-14.5v5.5c-4 1-6 4-6 7.5h6V24H18z"/></svg>
+            <p class="quote">"Minha postura melhorou, as dores sumiram e hoje me sinto mais forte e confiante. A Dani é incrível, atenciosa e faz a gente querer ir além a cada treino."</p>
+            <div class="testimonial-footer">
+              <div class="testimonial-who">
+                <strong>Luciana M.</strong>
+                <span>Professora, 48 anos</span>
+              </div>
+              <span class="result-chip">Dores nas costas zeradas</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <svg class="quote-mark" viewBox="0 0 32 24" fill="currentColor" aria-hidden="true"><path d="M0 24V14.5C0 6.5 5 1 12 0v5.5c-4 1-6 4-6 7.5h6V24H0zm18 0V14.5c0-8 5-13.5 12-14.5v5.5c-4 1-6 4-6 7.5h6V24H18z"/></svg>
+            <p class="quote">"Graças ao plano personalizado da Daniela, ganhei massa magra em 6 meses e melhorei meu condicionamento para corrida. O apoio dela é um diferencial."</p>
+            <div class="testimonial-footer">
+              <div class="testimonial-who">
+                <strong>João P.</strong>
+                <span>Desenvolvedor, 29 anos</span>
+              </div>
+              <span class="result-chip">+5kg de massa magra</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <svg class="quote-mark" viewBox="0 0 32 24" fill="currentColor" aria-hidden="true"><path d="M0 24V14.5C0 6.5 5 1 12 0v5.5c-4 1-6 4-6 7.5h6V24H0zm18 0V14.5c0-8 5-13.5 12-14.5v5.5c-4 1-6 4-6 7.5h6V24H18z"/></svg>
+            <p class="quote">"Eu me sentia desmotivada, mas a Dani me mostrou que eu podia! Hoje tenho mais disciplina, amo treinar e vejo resultados que nunca imaginei."</p>
+            <div class="testimonial-footer">
+              <div class="testimonial-who">
+                <strong>Ana C.</strong>
+                <span>Estudante, 22 anos</span>
+              </div>
+              <span class="result-chip">Disciplina conquistada</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="metodo" class="section section-alt">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="kicker">Como eu trabalho</p>
+          <h2>O método por trás dos resultados</h2>
+          <p>Seis princípios que guiam cada plano de treino que eu monto — sem fórmula mágica, sem atalho.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="0.6" fill="currentColor"/></svg></div>
+            <h3>Avaliação personalizada</h3>
+            <p>Cada plano começa entendendo seu histórico, suas limitações e seu objetivo real.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v5h5M20 20v-5h-5M5 9a8 8 0 0 1 14-3M19 15a8 8 0 0 1-14 3"/></svg></div>
+            <h3>Constância antes de intensidade</h3>
+            <p>Treino sustentável vence treino impossível de manter. Construímos o hábito primeiro.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16l8-8 5 5-8 8z"/><path d="M9 11l1.5 1.5M12 8l1.5 1.5"/></svg></div>
+            <h3>Técnica antes de carga</h3>
+            <p>Execução correta primeiro, peso depois. É assim que se previne lesão e se constrói força de verdade.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21c8 0 14-6 14-14 0 0-10-2-14 6-2 3-2 8 0 8z"/><path d="M5 21c2-4 4-7 9-10"/></svg></div>
+            <h3>Nutrição como aliada</h3>
+            <p>O treino entrega o estímulo; a alimentação entrega o resultado. Os dois andam juntos.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.4 8.4H4l1.8-3.6A8.4 8.4 0 1 1 21 11.5z"/></svg></div>
+            <h3>Comunicação constante</h3>
+            <p>Dúvida, dor ou desânimo: você tem um canal direto comigo entre uma sessão e outra.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M5 5H3v2a3 3 0 0 0 3 3M19 5h2v2a3 3 0 0 1-3 3"/><path d="M10 15v3M14 15v3M8 21h8"/></svg></div>
+            <h3>Comemorar cada vitória</h3>
+            <p>Do primeiro treino completo ao recorde pessoal: toda conquista importa e é celebrada.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section-light">
+      <div class="section-inner">
+        <div class="section-head centered">
+          <p class="kicker">Dúvidas frequentes</p>
+          <h2>Perguntas que recebo bastante</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Como funciona a consultoria online?<span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Minha consultoria online oferece um plano de treino 100% personalizado, elaborado de acordo com seus objetivos, nível de condicionamento e equipamentos disponíveis (em casa ou na academia). Você terá acesso a um aplicativo exclusivo com vídeos demonstrativos de cada exercício, além de suporte contínuo via WhatsApp e feedbacks semanais para ajustes e motivação.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Preciso ter equipamentos para treinar em casa?<span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Não necessariamente! Posso adaptar seu treino para ser realizado apenas com o peso do corpo ou com materiais simples que você já tenha em casa, como garrafas de água, cadeiras e mochilas. Se você tiver halteres, elásticos ou outros equipamentos, podemos incorporá-los para maior variedade e intensidade.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Em quanto tempo consigo ver resultados?<span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Os resultados variam de pessoa para pessoa, dependendo da dedicação, da frequência dos treinos, da alimentação e de outros fatores individuais. No entanto, muitos dos meus clientes começam a sentir e ver as primeiras mudanças significativas já nas primeiras 4 a 6 semanas. Consistência é a chave.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>O acompanhamento nutricional está incluído no pacote?<span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>O acompanhamento nutricional é oferecido como um serviço complementar, em parceria com nutricionistas qualificados. Isso garante um plano alimentar alinhado aos seus objetivos de treino, maximizando seus resultados. Podemos discutir as melhores opções durante a avaliação inicial.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Como faço para agendar uma avaliação inicial?<span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>É muito simples! Basta clicar em "Comece sua jornada" ou "Quero minha transformação" no site, ou entrar em contato diretamente pelo e-mail, telefone ou WhatsApp. Vamos agendar uma conversa para entender seus objetivos, tirar suas dúvidas e explicar como posso te ajudar.</p></div>
+          </details>
+        </div>
+
+        <div class="faq-cta">
+          <p>Ainda tem dúvidas? Não hesite em me contatar.</p>
+          <a href="#contato" class="btn btn-ghost on-light">Tire suas dúvidas direto comigo</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section contact-section">
+      <div class="section-inner">
+        <p class="kicker" style="justify-content:center;">Vamos conversar</p>
+        <h2>Pronta(o) para a sua transformação?</h2>
+        <p class="contact-lead">Envie uma mensagem ou ligue para agendarmos sua avaliação inicial gratuita. Juntos, vamos traçar o melhor caminho para você alcançar seus objetivos de saúde e fitness.</p>
+
+        <div class="contact-methods">
+          <a class="contact-method" href="tel:+5532987101669">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v3a2 2 0 0 1-2 2C9.5 20 4 14.5 4 7a2 2 0 0 1 1-3z"/></svg>
+            (32) 98710-1669
+          </a>
+          <a class="contact-method whatsapp" href="https://wa.me/5532987101669?text=Ol%C3%A1%20Daniela,%20gostaria%20de%20saber%20mais%20sobre%20seus%20servi%C3%A7os!" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.52 3.46 1.5 4.96l-1.61 5.91 6.04-1.57c1.45.79 3.09 1.21 4.78 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm3.39 12.88c-.14.24-.29.28-.59.39-.28.1-.64.16-.92.16-.27 0-.52-.04-.77-.13-.25-.09-1.04-.47-1.8-1.17-.76-.7-1.27-1.57-1.55-2.07-.28-.5-.03-.78.19-.99.19-.19.45-.46.61-.65.17-.19.2-.32.3-.53.11-.21.06-.39-.02-.55-.09-.17-.79-1.92-1.08-2.62-.27-.67-.55-.65-.75-.66-.19 0-.4-.01-.6-.01-.2 0-.5.07-.76.33-.27.26-1.03 1.01-1.03 2.46s1.06 2.85 1.21 3.05c.14.2.27.3.52.68.25.38.49.77.92 1.15.43.39.88.75 1.48 1.14.6.39 1.12.59 1.57.71.45.12.7.09.96.06.26-.03.85-.35 1.05-.7.2-.35.2-.65.14-.75z"/></svg>
+            Falar no WhatsApp
+          </a>
+        </div>
+
+        <div class="social-row">
+          <a href="https://instagram.com/danielafrofrigues2023" target="_blank" rel="noopener" aria-label="Instagram de Daniela Fernandes">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+          </a>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="ano-atual">2026</span> Daniela Fernandes Rodrigues — Personal Trainer &amp; Coach. Todos os direitos reservados.</p>
+    <p>Desenvolvido com paixão por uma vida ativa e saudável.</p>
+  </footer>
+
+  <script>
+    // Ano dinâmico no rodapé
+    document.getElementById('ano-atual').textContent = new Date().getFullYear();
+
+    // Destaque do item de menu correspondente à seção visível
+    const navItems = document.querySelectorAll('.nav-item');
+    const sections = document.querySelectorAll('main section[id], header#topo');
+
+    if ('IntersectionObserver' in window && sections.length) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = entry.target.getAttribute('id');
+            navItems.forEach((item) => {
+              item.classList.toggle('active', item.getAttribute('href') === '#' + id);
+            });
+          }
+        });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+
+      sections.forEach((section) => observer.observe(section));
+    }
+  </script>
+</body>
+</html>
